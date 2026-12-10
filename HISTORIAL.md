@@ -56,6 +56,22 @@
 - Repositorio público: <https://github.com/lilicastellanos2023-hue/censo-2022-tablero>
 - GitHub Pages: <https://lilicastellanos2023-hue.github.io/censo-2022-tablero/>
 - Rama `main`, raíz del repositorio, archivo `.nojekyll` incluido.
+- El repositorio se creó y se cargó con la API de GitHub (el `git push` por HTTPS no
+  funcionó en este entorno). El commit remoto quedó en `9a8c64d`. El repositorio local
+  se sincronizó con ese commit.
+- Pages se habilitó desde `main` / `/` y el sitio terminó en estado `built`.
+
+### Verificación
+
+- `GET` a la página y a los assets publicados: HTTP 200 en todos los casos
+  (`index.html`, CSS, JS, Chart.js, JSON y XLSX).
+- Chromium headless contra la URL publicada: 16 gráficos con instancia de Chart.js,
+  6 KPI, 24 filas en el mapa de calor, 24 en la tabla de provincias, 16 en la tabla de
+  departamentos y 5 pasos en el embudo. Sin errores de consola ni pedidos fallidos.
+- Escritorio (1440 px) y móvil (390 px): sin desborde horizontal.
+- Interacciones probadas: cambio de tema, porcentaje/absoluto en cocina y niveles,
+  escala log/lineal, Argentina/Catamarca en salud, línea/área, pirámide en personas/%,
+  orden del mapa de calor, búsqueda y orden de tablas, y descarga CSV.
 
 ## Temas pendientes
 
