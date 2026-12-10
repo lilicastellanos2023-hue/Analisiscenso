@@ -3,7 +3,8 @@
 Página web con **12 tableros y más de 15 gráficos** construidos con los datos del
 Censo Nacional de Población, Hogares y Viviendas 2022 de Argentina.
 
-**Demo:** https://lilicastellanos2023-hue.github.io/censo-2022-tablero/
+**Demo en Vercel:** https://analisis-censo.vercel.app/
+**Demo en GitHub Pages:** https://lilicastellanos2023-hue.github.io/censo-2022-tablero/
 
 Trabajo educativo del **Curso IA Generativa para Todos · Clase 08 · Paso 38**
 ("Tablero: gráficos y números"). No es una publicación oficial del INDEC.
@@ -65,6 +66,15 @@ conexión. Para publicarlo en GitHub Pages alcanza con subir el contenido a la r
 4. Se verificó el resultado con Chromium headless (Playwright): 16 gráficos
    renderizados, sin errores de consola, sin desborde horizontal en escritorio ni en
    móvil, y todas las interacciones probadas.
+
+## Despliegue
+
+- **Vercel:** <https://analisis-censo.vercel.app/> — proyecto `analisis-censo`, deploy
+  de producción desde el CLI. El repositorio está conectado, así que cada push a
+  `main` genera un deploy nuevo.
+- **GitHub Pages:** <https://lilicastellanos2023-hue.github.io/censo-2022-tablero/> —
+  rama `main`, raíz del repositorio, con `.nojekyll`.
+- Los dos sitios sirven exactamente los mismos archivos estáticos, sin build.
 
 ## Verificación de datos
 

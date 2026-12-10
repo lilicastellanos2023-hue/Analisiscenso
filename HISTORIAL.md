@@ -73,6 +73,26 @@
   escala log/lineal, Argentina/Catamarca en salud, línea/área, pirámide en personas/%,
   orden del mapa de calor, búsqueda y orden de tablas, y descarga CSV.
 
+### Publicación en Vercel — 9/12/2026
+
+- **Pedido:** publicar la misma página en Vercel.
+- Se subió el proyecto al repositorio público
+  <https://github.com/lilicastellanos2023-hue/Analisiscenso> (mismos 11 archivos que en
+  `censo-2022-tablero`).
+- Se instaló Vercel CLI 68.9.0 en la carpeta temporal (no en la entrega) y se inició
+  sesión con el flujo de dispositivo (`vercel login`, cuenta
+  `lilicastellanos2023-9574`), sin pegar tokens en el proyecto.
+- Deploy de producción desde `C:\IAGenerativa\Clase08_Paso38`:
+  <https://analisis-censo.vercel.app/> (proyecto `analisis-censo`).
+- Se conectó el proyecto de Vercel con el repositorio `Analisiscenso`
+  (`vercel git connect`): cada push a `main` genera un deploy nuevo.
+- Se agregó `.gitignore` con `.vercel` y `.env*` (el CLI creó un `.env.local` con un
+  token OIDC que no se versiona).
+- **Verificación:** HTTP 200 en la home y en CSS, JS, Chart.js, JSON y XLSX; Chromium
+  headless contra la URL de Vercel: 16 gráficos, 6 KPI, 24 filas en el mapa de calor,
+  24 en provincias, 16 en departamentos, 5 pasos en el embudo, sin errores de consola y
+  sin desborde horizontal en 1440 px ni 390 px.
+
 ## Temas pendientes
 
 - Confirmar con la cátedra si el nombre de carpeta correcto es `Clase08_Paso38` o
